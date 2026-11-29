@@ -1,4 +1,7 @@
-# Changelog
+---
+title: Changelog
+order: 20
+---
 
 ## 0.1.0
 
