@@ -1,6 +1,6 @@
-# Tessera documentation and support
+# Sellora documentation and support
 
-A Next.js site with the Tessera documentation and a support form.
+A Next.js site with the Sellora documentation and a support form.
 
 - Documentation: Markdown files in `content/docs`. Add or edit a file and it appears in the menu.
   Each file starts with a `title` and an `order`.
