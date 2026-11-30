@@ -6,15 +6,24 @@ order: 3
 | Section | Use it for |
 | --- | --- |
 | Announcement bar | Rotating messages above the header. Add one block per message. |
-| Header and footer | Logo, menus, search, account and cart. Both accept a color scheme. |
-| Slideshow | Large hero images with text and buttons. |
+| Header | Logo, menus, search, account and cart. Accepts a color scheme. |
+| Footer | Add blocks for the brand text, link lists, free text and the newsletter form. Up to 6 blocks, shown as equal columns that become accordions on phones. |
+| Slideshow | Large hero images with text and buttons, arrows and dots. Autoplay is optional. |
+| Banner | One image with a heading, text and up to two buttons. Choose height, alignment, text color and overlay. |
 | Banner grid, Mosaic | Image tiles that link to collections or pages. |
 | Product tabs | Tabs that each show a collection. |
 | Product grid | Pick products one by one with Product card blocks. |
-| Featured product | One product with its buy buttons. Image left or right. |
+| Featured product | One product laid out like the product page: gallery with thumbnails, price, variant picker, quantity and add to cart. Image left or right. |
 | Image with text | An image beside text, or text over the image. |
-| Testimonials | A slider of customer quotes. Add one block per quote. |
+| Testimonials | A slider of customer quotes. Add one block per quote. Choose how many show per row on desktop (default 3) and on mobile (default 1). |
 | FAQ | An accordion of questions. Optional search engine markup. |
 | Custom section | Any combination of blocks. |
 | Rich text, Features, Custom liquid, Contact form | Content for any page. |
 | Recently viewed, Related products | Product sliders. |
+
+## Blog and articles
+
+The blog page has settings for columns on desktop, image ratio, tag filter,
+date and author, excerpt and a read more link. The article page can show
+reading time, share links, tags, previous and next articles and more articles
+from the same blog. Comments follow your blog setting in Shopify.
