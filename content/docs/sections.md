@@ -27,3 +27,11 @@ The blog page has settings for columns on desktop, image ratio, tag filter,
 date and author, excerpt and a read more link. The article page can show
 reading time, share links, tags, previous and next articles and more articles
 from the same blog. Comments follow your blog setting in Shopify.
+
+## Headings and section style
+
+- Headings in Testimonials, FAQ, Product grid, Product tabs, Product recommendations, Recently viewed, Banner grid, Mosaic, Rich text and Contact form support bold, italic and links, and have a size and alignment setting.
+- Most content sections have a **Section style** group: a background image with a fade, and top and bottom dividers.
+- The Page section uses blocks: a page title block, a page content block and optional text blocks, with content width and padding settings.
+- Slideshow: slide or fade transition, arrow position (corners or sides) and dot position.
+- Header: sticky always or only when scrolling up, bottom border on or off, and menu font size.

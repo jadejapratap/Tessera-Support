@@ -3,6 +3,18 @@ title: Changelog
 order: 20
 ---
 
+## 1.0.2
+
+- Theme author is now Starwebs Technology.
+- New theme settings: buttons and inputs, animations and cart type.
+- Collection and search: sidebar filters, load more and infinite scroll, a styled sort menu and an empty state before searching.
+- Product page: gallery layout, extra image ratios and zoom type.
+- Section headings are rich text with size and alignment settings. Most content sections have a background image and dividers.
+- Page section uses title and content blocks.
+- Slideshow: fade transition and arrow and dot position. Header: sticky behavior, border and menu font size.
+- Cart page updates without reloading, and the cart count shows 99+ above 99.
+- The price filter applies as soon as the slider is released.
+
 ## 1.0.1
 
 - New Banner section.

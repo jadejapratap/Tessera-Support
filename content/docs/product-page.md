@@ -8,3 +8,6 @@ order: 5
 - Popup links (delivery, returns, size guide) that show a page, or a contact form when the page is empty.
 - Product details tabs. Each tab is one block with its own content.
 - Related and recently viewed sliders.
+- Gallery layout: thumbnails on the left, thumbnails below, carousel without thumbnails, or stacked images.
+- Image ratio: square, portrait, tall, landscape or adapted to the first image.
+- Image zoom: open full screen on click, zoom on hover, or no zoom.

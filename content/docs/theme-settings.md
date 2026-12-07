@@ -9,6 +9,9 @@ order: 2
 | Branding | Logo and favicon. |
 | Typography | Heading and body fonts and the heading size. |
 | Layout | Page width, corner radius and spacing. |
+| Buttons and inputs | Button corner radius, size, uppercase text and hover lift. Input corner radius. |
+| Animations | Zoom product images on hover and the zoom amount. Turned off for visitors who prefer reduced motion. |
+| Cart | Cart type (drawer or page) and what happens after adding a product. |
 | Product cards | Hover button labels, button shape and position, hover colors. |
 | Color swatches | Which product options show as swatches, swatch shape and size. |
 
