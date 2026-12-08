@@ -22,6 +22,7 @@ First release.
 - Page section with title and content blocks.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
+- Storefront translations: English, Gujarati and Hindi.
 - Product badges: position, shape, sale percentage, New badge and custom tag badges.
 - Typography: subheading and button fonts and base text size.
 - Announcement bar: text size, uppercase, arrows and a close button.

@@ -20,3 +20,7 @@ order: 2
 Every section has a **Color scheme** setting. Add, edit or remove schemes in
 **Theme settings > Colors**. The first scheme sets the page background and text.
 Changing the scheme of a section changes its background, text, buttons, links and inputs.
+
+### Languages
+
+The theme includes English, Gujarati and Hindi storefront text. Add a language in **Settings > Languages** and publish it; customers then see the translated text. Text you type in the theme editor, such as headings and button labels, can be translated with **Translate & Adapt**.
