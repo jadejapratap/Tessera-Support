@@ -38,4 +38,9 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Video section: play a YouTube or Vimeo link, or an uploaded video, with a cover image. Choose click to play or a silent loop (uploaded video only), the shape, corner radius and width.
 - Announcement bar: text size, uppercase, arrows and a close button for customers.
 - Countdown section: set an end date and time in your store's time zone (YYYY-MM-DD HH:MM). Choose what happens when it ends: show a message or hide the section.
+- Collection list: choose collections as blocks, with columns, image shape and optional product counts.
+- Featured blog: show the latest posts from a blog with image, date, excerpt and read more options.
+- Email signup: a newsletter form with heading, text and button label. Subscribers are added to your customer list with the newsletter tag.
+- Marquee: scrolling text with speed, direction and pause on hover. Motion is turned off for visitors who prefer reduced motion.
+- Logo list: a row of logos with optional links, size and gray style.
 
