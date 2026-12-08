@@ -35,3 +35,6 @@ from the same blog. Comments follow your blog setting in Shopify.
 - The Page section uses blocks: a page title block, a page content block and optional text blocks, with content width and padding settings.
 - Slideshow: slide or fade transition, arrow position (corners or sides) and dot position.
 - Header: sticky always or only when scrolling up, bottom border on or off, and menu font size.
+- Video section: play a YouTube or Vimeo link, or an uploaded video, with a cover image. Choose click to play or a silent loop (uploaded video only), the shape, corner radius and width.
+- Announcement bar: text size, uppercase, arrows and a close button for customers.
+

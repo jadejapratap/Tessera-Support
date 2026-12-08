@@ -20,5 +20,9 @@ First release.
 - Collection and search: filters with price slider, styled sort menu, grid layout buttons, drawer or sidebar filters, and page numbers, load more or infinite scroll.
 - Blog and article pages: columns, image ratio, read more, reading time, share links, previous and next article, related articles.
 - Page section with title and content blocks.
+- Video section for YouTube, Vimeo and uploaded videos.
+- Product badges: position, shape, sale percentage, New badge and custom tag badges.
+- Typography: subheading and button fonts and base text size.
+- Announcement bar: text size, uppercase, arrows and a close button.
 - Theme settings for buttons, inputs, animations and cart behavior.
 - Accessibility: contrast checked in every color scheme, keyboard friendly menus and reduced motion support.
