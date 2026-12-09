@@ -44,4 +44,5 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Marquee: scrolling text with speed, direction and pause on hover. Motion is turned off for visitors who prefer reduced motion.
 - Logo list: a row of logos with optional links, size and gray style.
 - Multicolumn: 1 to 4 columns of image, heading, text and link. Choose image shape, text alignment, gap and an optional card style; works well for benefits, services or a short story.
+- Map: shows a Google map from the address you type, with your opening hours or notes and a get directions button. No API key needed. Choose map left, right or above the details.
 
