@@ -23,7 +23,7 @@ First release.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
 - Collection list, Featured blog, Email signup, Marquee and Logo list sections.
-- Storefront translations: English, Gujarati, Hindi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Japanese, Korean, Chinese (Simplified), Russian, Turkish and Indonesian.
+- Storefront translations: English, Gujarati, Hindi, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Polish, Swedish, Turkish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese and Indonesian.
 - Product badges: position, shape, sale percentage, New badge and custom tag badges.
 - Typography: subheading and button fonts and base text size.
 - Announcement bar: text size, uppercase, arrows and a close button.
