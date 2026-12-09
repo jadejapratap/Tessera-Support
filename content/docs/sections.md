@@ -45,4 +45,5 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Logo list: a row of logos with optional links, size and gray style.
 - Multicolumn: 1 to 4 columns of image, heading, text and link. Choose image shape, text alignment, gap and an optional card style; works well for benefits, services or a short story.
 - Map: shows a Google map from the address you type, with your opening hours or notes and a get directions button. No API key needed. Choose map left, right or above the details.
+- Popup: a newsletter or promo popup. In the theme editor open any page, choose **Add section** in the footer area and pick Popup. Set the delay, how many days it stays hidden after closing, and which pages show it. It uses the browser dialog, so it closes with Esc and works with a keyboard. It is not added to your store by default.
 
