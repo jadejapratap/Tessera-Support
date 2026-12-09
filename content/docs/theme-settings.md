@@ -23,4 +23,4 @@ Changing the scheme of a section changes its background, text, buttons, links an
 
 ### Languages
 
-The theme includes English, Gujarati and Hindi storefront text. Add a language in **Settings > Languages** and publish it; customers then see the translated text. Text you type in the theme editor, such as headings and button labels, can be translated with **Translate & Adapt**.
+The theme includes storefront text in English, Gujarati, Hindi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Japanese, Korean, Chinese (Simplified), Russian, Turkish and Indonesian. Add a language in **Settings > Languages** and publish it; customers then see the translated text. Text you type in the theme editor, such as headings and button labels, can be translated with **Translate & Adapt**.

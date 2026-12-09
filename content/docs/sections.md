@@ -39,7 +39,7 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Announcement bar: text size, uppercase, arrows and a close button for customers.
 - Countdown section: set an end date and time in your store's time zone (YYYY-MM-DD HH:MM). Choose what happens when it ends: show a message or hide the section.
 - Collection list: choose collections as blocks, with columns, image shape and optional product counts.
-- Featured blog: show the latest posts from a blog with image, date, excerpt and read more options.
+- Featured blog: show the latest posts from a blog with image, date, excerpt and read more options. Choose a plain grid, or show the latest post beside its image (like Image with text) with the other posts in a grid below. A single post always shows beside its image, and you can put the image on the left or right.
 - Email signup: a newsletter form with heading, text and button label. Subscribers are added to your customer list with the newsletter tag.
 - Marquee: scrolling text with speed, direction and pause on hover. Motion is turned off for visitors who prefer reduced motion.
 - Logo list: a row of logos with optional links, size and gray style.
