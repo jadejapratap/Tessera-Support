@@ -43,4 +43,5 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Email signup: a newsletter form with heading, text and button label. Subscribers are added to your customer list with the newsletter tag.
 - Marquee: scrolling text with speed, direction and pause on hover. Motion is turned off for visitors who prefer reduced motion.
 - Logo list: a row of logos with optional links, size and gray style.
+- Multicolumn: 1 to 4 columns of image, heading, text and link. Choose image shape, text alignment, gap and an optional card style; works well for benefits, services or a short story.
 
