@@ -22,10 +22,12 @@ First release.
 - Page section with title and content blocks.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
-- Collection list, Featured blog, Email signup, Marquee and Logo list sections.
+- Collection list, Featured blog (grid, or latest post beside its image), Email signup, Marquee, Logo list, Multicolumn and Map sections.
+- Popup section: a welcome or promo popup with email signup that shows once per visitor, with delay and page options.
 - Storefront translations: English, Gujarati, Hindi, Odia, Assamese, Sinhala, Khmer, Burmese, Georgian, Kazakh, Uzbek, Azerbaijani, Mongolian, Amharic, Zulu, Icelandic, Catalan, Bulgarian, Croatian, Slovak, Slovenian, Serbian, Lithuanian, Latvian, Estonian, Nepali, Swahili, Afrikaans, Danish, Norwegian, Finnish, Czech, Ukrainian, Portuguese (Portugal), Greek, Romanian, Hungarian, Malay, Persian, Filipino, Arabic, Hebrew, Urdu, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Polish, Swedish, Turkish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese and Indonesian.
 - Product badges: position, shape, sale percentage, New badge and custom tag badges.
 - Typography: subheading and button fonts and base text size.
 - Announcement bar: text size, uppercase, arrows and a close button.
 - Theme settings for buttons, inputs, animations and cart behavior.
+- Right-to-left layout for Arabic, Hebrew, Urdu and Persian: menus, drawers and arrows flip automatically.
 - Accessibility: contrast checked in every color scheme, keyboard friendly menus and reduced motion support.
