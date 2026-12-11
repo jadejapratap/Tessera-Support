@@ -23,6 +23,6 @@ Changing the scheme of a section changes its background, text, buttons, links an
 
 ### Languages
 
-The theme includes storefront text in English, Gujarati, Hindi, Catalan, Bulgarian, Croatian, Slovak, Slovenian, Serbian, Lithuanian, Latvian, Estonian, Nepali, Swahili, Afrikaans, Danish, Norwegian, Finnish, Czech, Ukrainian, Portuguese (Portugal), Greek, Romanian, Hungarian, Malay, Persian, Filipino, Arabic, Hebrew, Urdu, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Polish, Swedish, Turkish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese and Indonesian.
+The theme includes storefront text in English, Gujarati, Hindi, Odia, Assamese, Sinhala, Khmer, Burmese, Georgian, Kazakh, Uzbek, Azerbaijani, Mongolian, Amharic, Zulu, Icelandic, Catalan, Bulgarian, Croatian, Slovak, Slovenian, Serbian, Lithuanian, Latvian, Estonian, Nepali, Swahili, Afrikaans, Danish, Norwegian, Finnish, Czech, Ukrainian, Portuguese (Portugal), Greek, Romanian, Hungarian, Malay, Persian, Filipino, Arabic, Hebrew, Urdu, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Polish, Swedish, Turkish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese and Indonesian.
 
 Arabic, Hebrew, Urdu and Persian are shown right to left automatically: the page direction, menus, drawers and arrows flip, and sliders still scroll normally.
