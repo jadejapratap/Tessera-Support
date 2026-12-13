@@ -45,6 +45,7 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Logo list: a row of logos with optional links, size and gray style.
 - Multicolumn: 1 to 4 columns of image, heading, text and link. Choose image shape, text alignment, gap and an optional card style; works well for benefits, services or a short story.
 - Map: shows a Google map from the address you type, with your opening hours or notes and a get directions button. No API key needed. Choose map left, right or above the details.
+- Product sliders (Product recommendations, Recently viewed, Product tabs, Product grid as carousel): choose how many products show per row on desktop and on mobile. Mobile shows 2 by default.
 - Popup: a newsletter or promo popup. In the theme editor choose **Add section** and pick Popup. Add it in the Footer group to show it on every page, or on one page to show it only there. Set the delay and which pages show it. By default it is a welcome popup: once a visitor closes it or signs up it does not come back. Turn off "Show only once" to choose how many days it stays hidden. It uses the browser dialog, so it closes with Esc and works with a keyboard. It is not added to your store by default.
 - Forms: the Contact form, footer newsletter, Email signup and Popup check the fields in the browser without reloading the page. An empty required field, a wrong email or a wrong phone number shows a message under that field. Email and message are always required; you can also make Name and Phone number required in the section settings.
 
