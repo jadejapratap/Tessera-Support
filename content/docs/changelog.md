@@ -18,7 +18,7 @@ First release.
 - Product page: swatches, sticky add to cart bar, popups, tabs, related and recently viewed sliders, gallery layouts, image ratios and zoom options.
 - Cart drawer and cart page with order note, coupon code, free shipping bar and upsell. The cart updates without reloading. Choose a drawer or page cart.
 - Collection and search: filters with price slider, styled sort menu, grid layout buttons, drawer or sidebar filters, and page numbers, load more or infinite scroll.
-- Blog and article pages: columns, image ratio, read more, reading time, share links, previous and next article, related articles.
+- Blog and article pages: boxed or plain article cards (tag on the image, author and date at the bottom), columns, image ratio, read more, reading time, share links, previous and next article, related articles.
 - Page section with title and content blocks.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
