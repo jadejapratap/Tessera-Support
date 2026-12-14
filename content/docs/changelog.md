@@ -13,13 +13,16 @@ First release.
 - Sections: announcement bar, slideshow, banner, banner grid, mosaic, image with text, custom section, product grid, product tabs, featured product, testimonials, FAQ, feature row and more.
 - Section headings support rich text, with size and alignment settings. Most content sections have a background image with a fade and top and bottom dividers.
 - Slideshow with slide or fade transition and arrow and dot position options.
-- Header with sticky options, optional border and menu font size.
+- Header with sticky options, optional border and menu font size. The logo stays centered on mobile, and the account icon on mobile is optional.
+- Mobile menu: tapping a menu item opens its page, and the arrow button opens its submenu. The open item and current page are highlighted.
 - Footer is block based: brand, link list, text and newsletter blocks.
 - Product page: swatches, sticky add to cart bar, popups, tabs, related and recently viewed sliders, gallery layouts, image ratios and zoom options.
 - Cart drawer and cart page with order note, coupon code, free shipping bar and upsell. The cart updates without reloading. Choose a drawer or page cart.
 - Collection and search: filters with price slider, styled sort menu, grid layout buttons, drawer or sidebar filters, and page numbers, load more or infinite scroll.
 - Blog and article pages: boxed or plain article cards (tag on the image, author and date at the bottom), columns, image ratio, read more, reading time, share links, previous and next article, related articles.
 - Page section with title and content blocks.
+- Contact form, footer newsletter, Email signup and Popup check required fields and email format in the browser, with a message under the field.
+- Product sliders show 2 products per row on mobile by default, and you can change it in each section.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
 - Collection list, Featured blog (grid, or latest post beside its image), Email signup, Marquee, Logo list, Multicolumn and Map sections.
