@@ -25,9 +25,9 @@ Changing the scheme of a section changes its background, text, buttons, links an
 
 Open **Theme settings → Wishlist**. Turn on **Enable wishlist** to show the heart buttons and the wishlist link. Turn it off and nothing wishlist related shows anywhere.
 
-1. Go to **Online Store → Pages → Add page**, name it "Wishlist" and set its template to `page.wishlist`.
-2. In Theme settings → Wishlist, pick that page in **Wishlist page**.
-3. Use the three checkboxes to show or hide the header icon (with a count), the heart on product cards and the button on the product page.
+The wishlist page is built in. It opens at `/search?view=wishlist`, so you do not need to create a page. If you want your own page instead, give it the `page.wishlist` template and pick it in **Wishlist page**.
+
+Use the three checkboxes to show or hide the header icon (with a count), the heart on product cards and the button on the product page.
 
 On the product page the heart saves the variant the visitor has selected, and the wishlist page shows that variant with its own image and price. The heart on product cards saves the product. Items are saved in the visitor's own browser. They are not shared between devices and do not sync with customer accounts.
 
