@@ -23,6 +23,7 @@ First release.
 - Page section with title and content blocks.
 - Contact form, footer newsletter, Email signup and Popup check required fields and email format in the browser, with a message under the field.
 - Product sliders show 2 products per row on mobile by default, and you can change it in each section.
+- Built-in wishlist: header icon with count, heart on product cards, button on the product page and a Wishlist page section. Turn it on in Theme settings.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
 - Collection list, Featured blog (grid, or latest post beside its image), Email signup, Marquee, Logo list, Multicolumn and Map sections.

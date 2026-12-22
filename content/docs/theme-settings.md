@@ -21,6 +21,16 @@ Every section has a **Color scheme** setting. Add, edit or remove schemes in
 **Theme settings > Colors**. The first scheme sets the page background and text.
 Changing the scheme of a section changes its background, text, buttons, links and inputs.
 
+### Wishlist
+
+Open **Theme settings → Wishlist**. Turn on **Enable wishlist** to show the heart buttons and the wishlist link. Turn it off and nothing wishlist related shows anywhere.
+
+1. Go to **Online Store → Pages → Add page**, name it "Wishlist" and set its template to `page.wishlist`.
+2. In Theme settings → Wishlist, pick that page in **Wishlist page**.
+3. Use the three checkboxes to show or hide the header icon (with a count), the heart on product cards and the button on the product page.
+
+Items are saved in the visitor's own browser. They are not shared between devices and do not sync with customer accounts.
+
 ### Languages
 
 The theme includes storefront text in English, Gujarati, Hindi, Odia, Assamese, Sinhala, Khmer, Burmese, Georgian, Kazakh, Uzbek, Azerbaijani, Mongolian, Amharic, Zulu, Icelandic, Catalan, Bulgarian, Croatian, Slovak, Slovenian, Serbian, Lithuanian, Latvian, Estonian, Nepali, Swahili, Afrikaans, Danish, Norwegian, Finnish, Czech, Ukrainian, Portuguese (Portugal), Greek, Romanian, Hungarian, Malay, Persian, Filipino, Arabic, Hebrew, Urdu, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Spanish, French, German, Italian, Portuguese (Brazil), Dutch, Polish, Swedish, Turkish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese and Indonesian.
