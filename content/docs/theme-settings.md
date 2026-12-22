@@ -21,6 +21,12 @@ Every section has a **Color scheme** setting. Add, edit or remove schemes in
 **Theme settings > Colors**. The first scheme sets the page background and text.
 Changing the scheme of a section changes its background, text, buttons, links and inputs.
 
+### Compare
+
+Open **Theme settings → Compare**. Turn on **Enable compare** to let visitors compare products. **Show compare button on product cards** adds a compare button to the hover buttons on each card.
+
+Visitors pick up to 4 products. A bar at the bottom of the page shows their picks, with Clear all and Compare buttons. The Compare button opens a table at `/search?view=compare` (it uses your existing search page, so there is nothing to create) with image, name, availability, vendor, options, price and Add to cart. Picks are saved in the visitor's own browser.
+
 ### Wishlist
 
 Open **Theme settings → Wishlist**. Turn on **Enable wishlist** to show the heart buttons and the wishlist link. Turn it off and nothing wishlist related shows anywhere.
