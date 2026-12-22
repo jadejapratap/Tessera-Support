@@ -23,7 +23,7 @@ Changing the scheme of a section changes its background, text, buttons, links an
 
 ### Compare
 
-Open **Theme settings → Compare**. Turn on **Enable compare** to let visitors compare products. **Show compare button on product cards** adds a compare button to the hover buttons on each card.
+Open **Theme settings → Compare**. Turn on **Enable compare** to let visitors compare products. **Show compare button on product cards** adds a compare button to the hover buttons on each card, and **Show compare button on product page** adds one next to Add to cart.
 
 Visitors pick up to 4 products. A bar at the bottom of the page shows their picks, with Clear all and Compare buttons. The Compare button opens a table at `/search?view=compare` (it uses your existing search page, so there is nothing to create) with image, name, availability, vendor, options, price and Add to cart. Picks are saved in the visitor's own browser.
 
