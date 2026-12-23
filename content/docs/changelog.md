@@ -26,6 +26,7 @@ First release.
 - Built-in wishlist: header icon with count, heart on product cards, button on the product page and a Wishlist page section. Turn it on in Theme settings.
 - Compare products: a compare button on product cards, a bottom bar with the picked products and a comparison table on the search page. Turn it on in Theme settings.
 - Shop the look section: product hotspots on an image, with a product list.
+- Stats section: animated number counters.
 - Video section for YouTube, Vimeo and uploaded videos.
 - Countdown section for sales and launches.
 - Collection list, Featured blog (grid, or latest post beside its image), Email signup, Marquee, Logo list, Multicolumn and Map sections.

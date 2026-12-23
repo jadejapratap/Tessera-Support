@@ -53,6 +53,10 @@ from the same blog. Comments follow your blog setting in Shopify.
 
 An image with dots on it. Tapping a dot opens a small card with the product's image, name, price and a Quick view link. Add one **Hotspot** block for each product (up to 8), pick the product, and set the horizontal and vertical position in percent to place the dot on the photo. A product list beside the image repeats the same products and can be turned off. You can also choose the image side, corner radius, heading and color scheme.
 
+## Stats
+
+Big numbers with a label, for example "10,000+ Happy customers". Add up to 6 **Stat** blocks. Each has text before the number (such as a currency symbol), the number, text after it (such as + or %), a label and a short description. The numbers count up from 0 when they scroll into view, and you can turn that off. You can set the columns, alignment, number size, dividers, heading and color scheme.
+
 ## Wishlist
 
 The wishlist is not a section you add. It opens inside your search page at `/search?view=wishlist` and shows the products a visitor saved with the heart button. If nothing is saved, it shows a message and a Continue shopping button.
