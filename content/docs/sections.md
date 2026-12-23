@@ -49,6 +49,10 @@ from the same blog. Comments follow your blog setting in Shopify.
 - Popup: a newsletter or promo popup. In the theme editor choose **Add section** and pick Popup. Add it in the Footer group to show it on every page, or on one page to show it only there. Set the delay and which pages show it. By default it is a welcome popup: once a visitor closes it or signs up it does not come back. Turn off "Show only once" to choose how many days it stays hidden. It uses the browser dialog, so it closes with Esc and works with a keyboard. It is not added to your store by default.
 - Forms: the Contact form, footer newsletter, Email signup and Popup check the fields in the browser without reloading the page. An empty required field, a wrong email or a wrong phone number shows a message under that field. Email and message are always required; you can also make Name and Phone number required in the section settings.
 
+## Shop the look
+
+An image with dots on it. Tapping a dot opens a small card with the product's image, name, price and a Quick view link. Add one **Hotspot** block for each product (up to 8), pick the product, and set the horizontal and vertical position in percent to place the dot on the photo. A product list beside the image repeats the same products and can be turned off. You can also choose the image side, corner radius, heading and color scheme.
+
 ## Wishlist
 
 The wishlist is not a section you add. It opens inside your search page at `/search?view=wishlist` and shows the products a visitor saved with the heart button. If nothing is saved, it shows a message and a Continue shopping button.
